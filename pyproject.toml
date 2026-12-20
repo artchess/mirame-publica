@@ -1,0 +1,54 @@
+[project]
+name = "mirame-publica"
+version = "0.1.1"
+description = "Servicio de publicaciones de Mírame: comparte un análisis con un enlace y una contraseña."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.15"
+dependencies = [
+    "argon2-cffi>=25.1.0",
+    "fastapi>=0.165.0",
+    "jinja2>=3.1.6",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.3",
+    "pyjwt>=2.15.1",
+    "python-multipart>=0.0.34",
+    "uvicorn>=0.54.0",
+]
+
+[project.optional-dependencies]
+# Almacén `azure_blob` y catálogo `azure_tablas`. Sin este extra el servicio corre con las estrategias `local`.
+azure = [
+    "aiohttp>=3.14.5",
+    "azure-data-tables>=12.7.0",
+    "azure-identity>=1.27.0",
+    "azure-storage-blob>=12.31.1",
+]
+
+[project.scripts]
+mirame-publica = "mirame_publica.cli:principal"
+
+[dependency-groups]
+dev = [
+    "httpx>=0.29.0",
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
+
+[build-system]
+requires = ["uv_build>=0.11.2,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.ruff]
+line-length = 120
+target-version = "py315"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "S", "ASYNC"]
+ignore = ["E501", "SIM108"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101", "S105", "S106"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

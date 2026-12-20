@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 916" width="1300" height="916" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#059669"/></marker><marker id="m7c3aed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#7c3aed"/></marker></defs>
+<rect x="0.75" y="0.75" width="1298.5" height="914.5" rx="12" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5"/>
+<text x="30" y="36" font-size="20" fill="#1f2937" text-anchor="start" font-weight="600">Ver un análisis publicado</text>
+<text x="30" y="58" font-size="13" fill="#566070" text-anchor="start">El enlace nunca lleva la contraseña. El video se pide con un enlace temporal que solo recibe quien tiene sesión.</text>
+<rect x="40" y="80" width="300" height="54" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="190" y="103" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Navegador</text>
+<text x="190" y="122" font-size="11.5" fill="#566070" text-anchor="middle">quien evalúa</text>
+<line x1="190" y1="134" x2="190" y2="892" stroke="#7c3aed" stroke-width="1.2" stroke-dasharray="4 5"/>
+<rect x="500" y="80" width="300" height="54" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="650" y="103" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Servicio de publicaciones</text>
+<text x="650" y="122" font-size="11.5" fill="#566070" text-anchor="middle">FastAPI en Container Apps</text>
+<line x1="650" y1="134" x2="650" y2="892" stroke="#059669" stroke-width="1.2" stroke-dasharray="4 5"/>
+<rect x="960" y="80" width="300" height="54" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+<text x="1110" y="103" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Azure Storage</text>
+<text x="1110" y="122" font-size="11.5" fill="#566070" text-anchor="middle">tablas (fichas) y blobs (archivos)</text>
+<line x1="1110" y1="134" x2="1110" y2="892" stroke="#d97706" stroke-width="1.2" stroke-dasharray="4 5"/>
+<path d="M 190,184 L 650,184" fill="none" stroke="#7c3aed" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#m7c3aed)"/>
+<circle cx="212" cy="184" r="11" fill="#7c3aed"/>
+<text x="212" y="188.5" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="600">1</text>
+<rect x="377.1" y="159.5" width="85.9" height="19.5" rx="4" fill="#ffffff" fill-opacity="0.94"/>
+<text x="420.0" y="173" font-size="12.5" fill="#1f2937" text-anchor="middle">GET /p/&lt;id&gt;/</text>
+<rect x="385.9" y="188.5" width="68.2" height="18.5" rx="4" fill="#ffffff" fill-opacity="0.94"/>
+<text x="420.0" y="201" font-size="11.5" fill="#566070" text-anchor="middle">sin sesión</text>
+<path d="M 650,250 L 190,250" fill="none" stroke="#059669" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#m059669)"/>
+<circle cx="628" cy="250" r="11" fill="#059669"/>
+<text x="628" y="254.5" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="600">2</text>
+<rect x="325.2" y="225.5" width="189.6" height="19.5" rx="4" fill="#ffffff" fill-opacity="0.94"/>
+<text x="420.0" y="239" font-size="12.5" fill="#1f2937" text-anchor="middle">página que pide la contraseña</text>
+<rect x="301.0" y="254.5" width="238.0" height="18.5" rx="4" fill="#ffffff" fill-opacity="0.94"/>
+<text x="420.0" y="267" font-size="11.5" fill="#566070" text-anchor="middle">la misma respuesta exista o no el enlace</text>
+<path d="M 190,316 L 650,316" fill="none" stroke="#7c3aed" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#m7c3aed)"/>
+<circle cx="212" cy="316" r="11" fill="#7c3aed"/>
+<text x="212" y="320.5" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="600">3</text>
+<rect x="352.6" y="291.5" width="134.9" height="19.5" rx="4" fill="#ffffff" fill-opacity="0.94"/>
+<text x="420.0" y="305" font-size="12.5" fill="#1f2937" text-anchor="middle">POST /p/&lt;id&gt;/entrar</text>
+<rect x="381.9" y="320.5" width="76.1" height="18.5" rx="4" fill="#ffffff" fill-opacity="0.94"/>
+<text x="420.0" y="333" font-size="11.5" fill="#566070" text-anchor="middle">contraseña</text>
+<path d="M 650,382 L 1110,382" fill="none" stroke="#059669" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#m059669)"/>
+<circle cx="672" cy="382" r="11" fill="#059669"/>
+<text x="672" y="386.5" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="600">4</text>
+<rect x="737.4" y="357.5" width="285.2" height="19.5" rx="4" fill="#ffffff" fill-opacity="0.94"/>
+<text x="880.0" y="371" font-size="12.5" fill="#1f2937" text-anchor="middle">lee la publicación y sus intentos en las tablas</text>
+<rect x="716.2" y="386.5" width="327.6" height="18.5" rx="4" fill="#ffffff" fill-opacity="0.94"/>
+<text x="880.0" y="399" font-size="11.5" fill="#566070" text-anchor="middle">compara con la huella guardada · anota el intento si falla</text>
+<path d="M 650,448 L 190,448" fill="none" stroke="#059669" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#m059669)"/>
+<circle cx="628" cy="448" r="11" fill="#059669"/>
+<text x="628" y="452.5" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="600">5</text>
+<rect x="320.5" y="423.5" width="199.0" height="19.5" rx="4" fill="#ffffff" fill-opacity="0.94"/>
+<text x="420.0" y="437" font-size="12.5" fill="#1f2937" text-anchor="middle">303 y cookie de sesión firmada</text>
+<rect x="278.0" y="452.5" width="283.9" height="18.5" rx="4" fill="#ffffff" fill-opacity="0.94"/>
+<text x="420.0" y="465" font-size="11.5" fill="#566070" text-anchor="middle">vale solo para esta publicación y dura unas horas</text>
+<path d="M 190,514 L 650,514" fill="none" stroke="#7c3aed" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#m7c3aed)"/>
+<circle cx="212" cy="514" r="11" fill="#7c3aed"/>
+<text x="212" y="518.5" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="600">6</text>
+<rect x="377.1" y="489.5" width="85.9" height="19.5" rx="4" fill="#ffffff" fill-opacity="0.94"/>
+<text x="420.0" y="503" font-size="12.5" fill="#1f2937" text-anchor="middle">GET /p/&lt;id&gt;/</text>
+<rect x="377.9" y="518.5" width="84.1" height="18.5" rx="4" fill="#ffffff" fill-opacity="0.94"/>
+<text x="420.0" y="531" font-size="11.5" fill="#566070" text-anchor="middle">con la sesión</text>
+<path d="M 650,580 L 1110,580" fill="none" stroke="#059669" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#m059669)"/>
+<circle cx="672" cy="580" r="11" fill="#059669"/>
+<text x="672" y="584.5" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="600">7</text>
+<rect x="822.8" y="555.5" width="114.5" height="19.5" rx="4" fill="#ffffff" fill-opacity="0.94"/>
+<text x="880.0" y="569" font-size="12.5" fill="#1f2937" text-anchor="middle">lee reporte.html</text>
+<rect x="808.2" y="584.5" width="143.6" height="18.5" rx="4" fill="#ffffff" fill-opacity="0.94"/>
+<text x="880.0" y="597" font-size="11.5" fill="#566070" text-anchor="middle">del contenedor de blobs</text>
+<path d="M 650,646 L 190,646" fill="none" stroke="#059669" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#m059669)"/>
+<circle cx="628" cy="646" r="11" fill="#059669"/>
+<text x="628" y="650.5" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="600">8</text>
+<rect x="356.7" y="621.5" width="126.6" height="19.5" rx="4" fill="#ffffff" fill-opacity="0.94"/>
+<text x="420.0" y="635" font-size="12.5" fill="#1f2937" text-anchor="middle">200 · reporte.html</text>
+<rect x="295.1" y="650.5" width="249.9" height="18.5" rx="4" fill="#ffffff" fill-opacity="0.94"/>
+<text x="420.0" y="663" font-size="11.5" fill="#566070" text-anchor="middle">lo entrega el servicio: pesa menos de 1 MB</text>
+<path d="M 190,712 L 650,712" fill="none" stroke="#7c3aed" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#m7c3aed)"/>
+<circle cx="212" cy="712" r="11" fill="#7c3aed"/>
+<text x="212" y="716.5" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="600">9</text>
+<rect x="347.3" y="687.5" width="145.4" height="19.5" rx="4" fill="#ffffff" fill-opacity="0.94"/>
+<text x="420.0" y="701" font-size="12.5" fill="#1f2937" text-anchor="middle">GET /p/&lt;id&gt;/video.mp4</text>
+<rect x="346.0" y="716.5" width="148.1" height="18.5" rx="4" fill="#ffffff" fill-opacity="0.94"/>
+<text x="420.0" y="729" font-size="11.5" fill="#566070" text-anchor="middle">lo pide el propio reporte</text>
+<path d="M 650,778 L 190,778" fill="none" stroke="#059669" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#m059669)"/>
+<circle cx="628" cy="778" r="11" fill="#059669"/>
+<text x="628" y="782.5" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="600">10</text>
+<rect x="320.0" y="753.5" width="200.0" height="19.5" rx="4" fill="#ffffff" fill-opacity="0.94"/>
+<text x="420.0" y="767" font-size="12.5" fill="#1f2937" text-anchor="middle">307 · enlace temporal del video</text>
+<rect x="293.1" y="782.5" width="253.8" height="18.5" rx="4" fill="#ffffff" fill-opacity="0.94"/>
+<text x="420.0" y="795" font-size="11.5" fill="#566070" text-anchor="middle">solo para quien tiene sesión · vence con ella</text>
+<path d="M 190,844 L 1110,844" fill="none" stroke="#7c3aed" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#m7c3aed)"/>
+<circle cx="212" cy="844" r="11" fill="#7c3aed"/>
+<text x="212" y="848.5" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="600">11</text>
+<rect x="508.6" y="819.5" width="282.7" height="19.5" rx="4" fill="#ffffff" fill-opacity="0.94"/>
+<text x="650.0" y="833" font-size="12.5" fill="#1f2937" text-anchor="middle">GET del video por rangos, directo a los blobs</text>
+<rect x="553.2" y="848.5" width="193.5" height="18.5" rx="4" fill="#ffffff" fill-opacity="0.94"/>
+<text x="650.0" y="861" font-size="11.5" fill="#566070" text-anchor="middle">el servicio no transmite el video</text>
+</svg>

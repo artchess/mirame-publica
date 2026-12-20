@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+dist/
+
+# Configuración y datos locales: nunca al repositorio
+.env
+.env.*
+!.env.example
+datos/
+
+# Sistema
+.DS_Store
+Thumbs.db

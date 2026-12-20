@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 850" width="1300" height="850" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<defs><marker id="m059669" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#059669"/></marker><marker id="m2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/></marker></defs>
+<rect x="0.75" y="0.75" width="1298.5" height="848.5" rx="12" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5"/>
+<text x="30" y="36" font-size="20" fill="#1f2937" text-anchor="start" font-weight="600">Publicar un análisis</text>
+<text x="30" y="58" font-size="13" fill="#566070" text-anchor="start">Actualizar sigue el mismo camino, pero solo sube los archivos que cambiaron.</text>
+<rect x="40" y="80" width="300" height="54" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="190" y="103" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">App Mírame</text>
+<text x="190" y="122" font-size="11.5" fill="#566070" text-anchor="middle">escritorio de quien publica</text>
+<line x1="190" y1="134" x2="190" y2="826" stroke="#2563eb" stroke-width="1.2" stroke-dasharray="4 5"/>
+<rect x="500" y="80" width="300" height="54" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="650" y="103" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Servicio de publicaciones</text>
+<text x="650" y="122" font-size="11.5" fill="#566070" text-anchor="middle">FastAPI en Container Apps</text>
+<line x1="650" y1="134" x2="650" y2="826" stroke="#059669" stroke-width="1.2" stroke-dasharray="4 5"/>
+<rect x="960" y="80" width="300" height="54" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+<text x="1110" y="103" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">Azure Storage</text>
+<text x="1110" y="122" font-size="11.5" fill="#566070" text-anchor="middle">tablas (fichas) y blobs (archivos)</text>
+<line x1="1110" y1="134" x2="1110" y2="826" stroke="#d97706" stroke-width="1.2" stroke-dasharray="4 5"/>
+<path d="M 190,184 L 650,184" fill="none" stroke="#2563eb" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#m2563eb)"/>
+<circle cx="212" cy="184" r="11" fill="#2563eb"/>
+<text x="212" y="188.5" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="600">1</text>
+<rect x="333.0" y="159.5" width="174.0" height="19.5" rx="4" fill="#ffffff" fill-opacity="0.94"/>
+<text x="420.0" y="173" font-size="12.5" fill="#1f2937" text-anchor="middle">POST /api/v1/publicaciones</text>
+<rect x="250.0" y="188.5" width="339.9" height="18.5" rx="4" fill="#ffffff" fill-opacity="0.94"/>
+<text x="420.0" y="201" font-size="11.5" fill="#566070" text-anchor="middle">clave de publicador · título · contraseña · lista de archivos</text>
+<path d="M 650,250 L 1110,250" fill="none" stroke="#059669" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#m059669)"/>
+<circle cx="672" cy="250" r="11" fill="#059669"/>
+<text x="672" y="254.5" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="600">2</text>
+<rect x="790.9" y="225.5" width="178.1" height="19.5" rx="4" fill="#ffffff" fill-opacity="0.94"/>
+<text x="880.0" y="239" font-size="12.5" fill="#1f2937" text-anchor="middle">lee al publicador en la tabla</text>
+<rect x="797.0" y="254.5" width="166.0" height="18.5" rx="4" fill="#ffffff" fill-opacity="0.94"/>
+<text x="880.0" y="267" font-size="11.5" fill="#566070" text-anchor="middle">valida la clave y los límites</text>
+<path d="M 650,316 L 1110,316" fill="none" stroke="#059669" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#m059669)"/>
+<circle cx="672" cy="316" r="11" fill="#059669"/>
+<text x="672" y="320.5" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="600">3</text>
+<rect x="777.4" y="291.5" width="205.1" height="19.5" rx="4" fill="#ffffff" fill-opacity="0.94"/>
+<text x="880.0" y="305" font-size="12.5" fill="#1f2937" text-anchor="middle">guarda la publicación en la tabla</text>
+<rect x="750.9" y="320.5" width="258.1" height="18.5" rx="4" fill="#ffffff" fill-opacity="0.94"/>
+<text x="880.0" y="333" font-size="11.5" fill="#566070" text-anchor="middle">estado «pendiente» · huella de la contraseña</text>
+<path d="M 650,382 L 190,382" fill="none" stroke="#059669" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#m059669)"/>
+<circle cx="628" cy="382" r="11" fill="#059669"/>
+<text x="628" y="386.5" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="600">4</text>
+<rect x="342.2" y="357.5" width="155.5" height="19.5" rx="4" fill="#ffffff" fill-opacity="0.94"/>
+<text x="420.0" y="371" font-size="12.5" fill="#1f2937" text-anchor="middle">201 · id y plan de subida</text>
+<rect x="262.5" y="386.5" width="315.1" height="18.5" rx="4" fill="#ffffff" fill-opacity="0.94"/>
+<text x="420.0" y="399" font-size="11.5" fill="#566070" text-anchor="middle">una dirección temporal por cada parte de cada archivo</text>
+<path d="M 190,448 L 1110,448" fill="none" stroke="#2563eb" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#m2563eb)"/>
+<circle cx="212" cy="448" r="11" fill="#2563eb"/>
+<text x="212" y="452.5" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="600">5</text>
+<rect x="527.9" y="423.5" width="244.1" height="19.5" rx="4" fill="#ffffff" fill-opacity="0.94"/>
+<text x="650.0" y="437" font-size="12.5" fill="#1f2937" text-anchor="middle">PUT de cada parte, directo a los blobs</text>
+<rect x="488.5" y="452.5" width="323.0" height="18.5" rx="4" fill="#ffffff" fill-opacity="0.94"/>
+<text x="650.0" y="465" font-size="11.5" fill="#566070" text-anchor="middle">sin pasar por el servicio · se puede reanudar si se corta</text>
+<path d="M 190,514 L 650,514" fill="none" stroke="#2563eb" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#m2563eb)"/>
+<circle cx="212" cy="514" r="11" fill="#2563eb"/>
+<text x="212" y="518.5" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="600">6</text>
+<rect x="306.2" y="489.5" width="227.6" height="19.5" rx="4" fill="#ffffff" fill-opacity="0.94"/>
+<text x="420.0" y="503" font-size="12.5" fill="#1f2937" text-anchor="middle">POST …/subidas/&lt;subida&gt;/confirmar</text>
+<rect x="349.5" y="518.5" width="141.0" height="18.5" rx="4" fill="#ffffff" fill-opacity="0.94"/>
+<text x="420.0" y="531" font-size="11.5" fill="#566070" text-anchor="middle">lista de partes subidas</text>
+<path d="M 650,580 L 1110,580" fill="none" stroke="#059669" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#m059669)"/>
+<circle cx="672" cy="580" r="11" fill="#059669"/>
+<text x="672" y="584.5" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="600">7</text>
+<rect x="745.1" y="555.5" width="269.7" height="19.5" rx="4" fill="#ffffff" fill-opacity="0.94"/>
+<text x="880.0" y="569" font-size="12.5" fill="#1f2937" text-anchor="middle">une las partes de cada archivo en los blobs</text>
+<rect x="714.4" y="584.5" width="331.2" height="18.5" rx="4" fill="#ffffff" fill-opacity="0.94"/>
+<text x="880.0" y="597" font-size="11.5" fill="#566070" text-anchor="middle">comprueba tamaños y que estén los archivos obligatorios</text>
+<path d="M 650,646 L 1110,646" fill="none" stroke="#059669" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#m059669)"/>
+<circle cx="672" cy="646" r="11" fill="#059669"/>
+<text x="672" y="650.5" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="600">8</text>
+<rect x="760.6" y="621.5" width="238.9" height="19.5" rx="4" fill="#ffffff" fill-opacity="0.94"/>
+<text x="880.0" y="635" font-size="12.5" fill="#1f2937" text-anchor="middle">activa los archivos nuevos en la tabla</text>
+<rect x="697.1" y="650.5" width="365.9" height="18.5" rx="4" fill="#ffffff" fill-opacity="0.94"/>
+<text x="880.0" y="663" font-size="11.5" fill="#566070" text-anchor="middle">un solo cambio: nadie ve un reporte a medias · borra lo anterior</text>
+<path d="M 650,712 L 190,712" fill="none" stroke="#059669" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#m059669)"/>
+<circle cx="628" cy="712" r="11" fill="#059669"/>
+<text x="628" y="716.5" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="600">9</text>
+<rect x="300.8" y="687.5" width="238.5" height="19.5" rx="4" fill="#ffffff" fill-opacity="0.94"/>
+<text x="420.0" y="701" font-size="12.5" fill="#1f2937" text-anchor="middle">200 · enlace https://&lt;servicio&gt;/p/&lt;id&gt;/</text>
+<path d="M 190,766 L 236,766 L 236,790 L 190,790" fill="none" stroke="#2563eb" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#m2563eb)"/>
+<circle cx="212" cy="766" r="11" fill="#2563eb"/>
+<text x="212" y="770.5" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="600">10</text>
+<text x="250" y="776" font-size="12.5" fill="#1f2937" text-anchor="start">anota publicacion.json en la carpeta del análisis</text>
+<text x="250" y="793" font-size="11.5" fill="#566070" text-anchor="start">enlace, id y huellas de los archivos subidos</text>
+</svg>

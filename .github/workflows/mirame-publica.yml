@@ -1,0 +1,105 @@
+# Mírame Publica: pruebas, imagen y revisión de vulnerabilidades.
+#
+# - En cada cambio: pruebas (también contra el emulador de Azure),
+#   construcción de la imagen y escaneo. La construcción falla si hay una vulnerabilidad
+#   alta o crítica que ya tenga arreglo.
+# - Con una etiqueta `mirame-publica-v<versión>` o al lanzarlo a mano: además sube la
+#   imagen a GHCR con el permiso temporal del propio flujo. No hay credenciales guardadas,
+#   y GitHub no despliega ni conoce nada de Azure.
+name: Mírame Publica
+
+on:
+  push:
+    branches: [main]
+    tags: ["mirame-publica-v*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  IMAGEN: ghcr.io/${{ github.repository_owner }}/mirame-publica
+  # La cuenta y la llave del emulador Azurite: públicas, documentadas por Microsoft. No abren nada real.
+  CADENA_AZURITE: "DefaultEndpointsProtocol=http;AccountName=devstoreaccount1;AccountKey=Eby8vdM02xNOcqFlqUwJPLlmEtlCDXJ1OUzFT50uSRZ6IFsuFq2UVErCz4I6tq/K1SZFPTOtr/KBHBeksoGMGw==;BlobEndpoint=http://127.0.0.1:10000/devstoreaccount1;TableEndpoint=http://127.0.0.1:10002/devstoreaccount1;"
+
+jobs:
+  pruebas:
+    name: Pruebas
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10
+        with:
+          enable-cache: true
+          cache-dependency-glob: uv.lock
+      - name: Emulador de Azure Storage (Azurite)
+        run: >
+          docker run -d -p 10000:10000 -p 10002:10002 mcr.microsoft.com/azure-storage/azurite
+          azurite --blobHost 0.0.0.0 --tableHost 0.0.0.0 --skipApiVersionCheck --inMemoryPersistence
+      - name: Instalar dependencias
+        run: uv sync --locked --extra azure
+      - name: Estilo (ruff)
+        run: |
+          uv run ruff check .
+          uv run ruff format --check .
+      - name: Pruebas (pytest), con las estrategias local y Azure
+        env:
+          MIRAME_PUBLICA_PRUEBAS_AZURITE: ${{ env.CADENA_AZURITE }}
+        run: uv run pytest -q
+      - name: Vulnerabilidades en las dependencias
+        run: uv audit --preview-features audit-command
+
+  imagen:
+    name: Imagen
+    needs: pruebas
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: docker/setup-buildx-action@v4
+      - name: Etiquetas de la imagen
+        id: meta
+        uses: docker/metadata-action@v6
+        with:
+          images: ${{ env.IMAGEN }}
+          tags: |
+            type=match,pattern=mirame-publica-v(.*),group=1
+            type=sha
+      - name: Construir
+        uses: docker/build-push-action@v7
+        with:
+          context: .
+          load: true
+          tags: ${{ env.IMAGEN }}:revision
+          labels: ${{ steps.meta.outputs.labels }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+      - name: Vulnerabilidades en la imagen
+        uses: aquasecurity/trivy-action@v0.36.0
+        with:
+          image-ref: ${{ env.IMAGEN }}:revision
+          scanners: vuln
+          severity: HIGH,CRITICAL
+          ignore-unfixed: true
+          exit-code: "1"
+      - name: La imagen arranca
+        run: docker run --rm ${{ env.IMAGEN }}:revision --version
+      - name: Entrar a GHCR
+        if: startsWith(github.ref, 'refs/tags/') || github.event_name == 'workflow_dispatch'
+        uses: docker/login-action@v4
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - name: Subir a GHCR
+        if: startsWith(github.ref, 'refs/tags/') || github.event_name == 'workflow_dispatch'
+        uses: docker/build-push-action@v7
+        with:
+          context: .
+          push: true
+          tags: ${{ steps.meta.outputs.tags }}
+          labels: ${{ steps.meta.outputs.labels }}
+          cache-from: type=gha

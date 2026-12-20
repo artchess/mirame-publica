@@ -1,0 +1,3 @@
+# Los parámetros de cada despliegue no se suben: solo el ejemplo.
+*.bicepparam
+!ejemplo.bicepparam

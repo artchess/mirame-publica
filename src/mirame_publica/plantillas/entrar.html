@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Análisis compartido · Mírame</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --fondo: #f5f4f1; --panel: #ffffff; --texto: #1b1e23; --suave: #626a76; --linea: #d9d5cd;
+    --acento: #1b1e23; --sobre-acento: #ffffff; --error: #b42318; --error-fondo: #fef3f2; --foco: #2563eb;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --fondo: #14161a; --panel: #1e2126; --texto: #f0f1f3; --suave: #a4abb6; --linea: #363b44;
+      --acento: #f0f1f3; --sobre-acento: #14161a; --error: #fda29b; --error-fondo: #3a1512; --foco: #7aa7ff;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 16px;
+    background: var(--fondo); color: var(--texto);
+    font: 16px/1.5 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  main {
+    width: 100%; max-width: 380px; padding: 28px; background: var(--panel);
+    border: 1px solid var(--linea); border-radius: 14px;
+  }
+  .marca { margin: 0 0 18px; font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--suave); }
+  h1 { margin: 0 0 6px; font-size: 22px; line-height: 1.25; }
+  p { margin: 0 0 20px; color: var(--suave); }
+  label { display: block; margin-bottom: 6px; font-weight: 600; font-size: 14px; }
+  input {
+    width: 100%; padding: 11px 12px; font: inherit; color: inherit; background: var(--fondo);
+    border: 1px solid var(--linea); border-radius: 8px;
+  }
+  button {
+    width: 100%; margin-top: 16px; padding: 11px 12px; font: inherit; font-weight: 600; cursor: pointer;
+    color: var(--sobre-acento); background: var(--acento); border: 0; border-radius: 8px;
+  }
+  input:focus-visible, button:focus-visible { outline: 2px solid var(--foco); outline-offset: 2px; }
+  .error {
+    margin: 0 0 16px; padding: 10px 12px; font-size: 14px; color: var(--error);
+    background: var(--error-fondo); border-radius: 8px;
+  }
+</style>
+</head>
+<body>
+<main>
+  <div class="marca">Mírame</div>
+  <h1>Análisis compartido</h1>
+  <p>Escribe la contraseña que te dieron para verlo.</p>
+  {% if error %}<div class="error" role="alert">{{ error }}</div>{% endif %}
+  <form method="post" action="{{ accion }}">
+    <label for="{{ campo }}">Contraseña</label>
+    <input id="{{ campo }}" name="{{ campo }}" type="password" autocomplete="current-password"
+           maxlength="{{ largo_maximo }}" required autofocus>
+    <button type="submit">Entrar</button>
+  </form>
+</main>
+</body>
+</html>

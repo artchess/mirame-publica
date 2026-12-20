@@ -1,0 +1,8 @@
+# La imagen lleva solo código y dependencias: todo queda fuera, salvo lo que se nombra abajo.
+*
+!pyproject.toml
+!uv.lock
+!README.md
+!src/
+**/__pycache__/
+**/*.pyc

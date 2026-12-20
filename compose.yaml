@@ -1,0 +1,36 @@
+# Desarrollo local. No es el despliegue: eso está en infra/.
+#
+#   docker compose up --build                     el servicio en un contenedor, con las estrategias `local`
+#   docker compose --profile azurite up azurite   solo el emulador de Azure Storage (blobs y tablas)
+#
+# El servicio toma su configuración de `.env` (copia `.env.example`). Dentro del
+# contenedor las carpetas locales son las de abajo, sobre un volumen que conserva los datos.
+
+services:
+  servicio:
+    build: .
+    env_file: .env
+    environment:
+      MIRAME_PUBLICA_ALMACEN_LOCAL_CARPETA: /datos/archivos
+      MIRAME_PUBLICA_CATALOGO_LOCAL_CARPETA: /datos/fichas
+    ports:
+      - "127.0.0.1:${MIRAME_PUBLICA_PUERTO:-8000}:${MIRAME_PUBLICA_PUERTO:-8000}"
+    volumes:
+      - datos:/datos
+
+  # Emula Azure Blob Storage y Table Storage. Para probar los adaptadores de Azure,
+  # lanza el servicio en tu computadora con la «Opción 2» de `.env.example`:
+  # así el servicio y la app llegan al emulador por la misma dirección.
+  azurite:
+    profiles: [azurite]
+    image: mcr.microsoft.com/azure-storage/azurite
+    command: azurite --blobHost 0.0.0.0 --tableHost 0.0.0.0 --location /data
+    ports:
+      - "127.0.0.1:10000:10000"
+      - "127.0.0.1:10002:10002"
+    volumes:
+      - azurite:/data
+
+volumes:
+  datos:
+  azurite:
