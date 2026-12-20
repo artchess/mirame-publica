@@ -13,7 +13,7 @@ Arquitectura del servicio de publicaciones del [issue #10](https://github.com/ja
 - **Los archivos grandes no pasan por el servicio.** La app sube directo al almacén y el navegador ve el video directo desde el almacén. En ambos casos con enlaces temporales, que el servicio da solo a quien corresponde.
 - **El almacenamiento es intercambiable.** Hay dos estrategias, cada una elegida por una variable de entorno: dónde van los archivos (`azure_blob` o `local`) y dónde van las fichas (`azure_tablas` o `local`). El resto del código no sabe cuál está usando.
 - **Nada fijo en el código.** Toda la configuración entra por variables de entorno `MIRAME_PUBLICA_*`, leídas en un solo lugar.
-- **Proyecto aparte.** Vive en su propio repositorio, `mirame-publica`, con su propio `pyproject.toml`; la app de escritorio está en [Mírame](https://github.com/jacomv/mirame). La app de escritorio no gana ninguna dependencia.
+- **Proyecto aparte.** Vive en su propio repositorio, `mirame-publica`, con su propio `pyproject.toml`; la app de escritorio está en [Mírame](https://github.com/artchess/mirame). La app de escritorio no gana ninguna dependencia.
 
 ## 2. Alcance y decisiones tomadas
 
@@ -525,7 +525,7 @@ Los nombres de los recursos, los pasos para desplegar y el costo estimado están
 
 ## 14. El cliente en la app de escritorio
 
-Vive en un módulo nuevo de [Mírame](https://github.com/jacomv/mirame), `src/mirame/publicar.py` en su repositorio, hecho solo con la biblioteca estándar. Instalar Mírame sigue siendo un comando y sin dependencias nuevas.
+Vive en un módulo nuevo de [Mírame](https://github.com/artchess/mirame), `src/mirame/publicar.py` en su repositorio, hecho solo con la biblioteca estándar. Instalar Mírame sigue siendo un comando y sin dependencias nuevas.
 
 | Dónde | Qué hay |
 |---|---|

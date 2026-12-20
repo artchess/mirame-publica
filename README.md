@@ -1,6 +1,6 @@
 # Mírame Publica
 
-Servicio para compartir un análisis de [Mírame](https://github.com/jacomv/mirame) con un enlace y una contraseña.
+Servicio para compartir un análisis de [Mírame](https://github.com/artchess/mirame) con un enlace y una contraseña.
 
 Mírame analiza sermones en tu computadora. Este servicio es la parte opcional que vive en la nube: recibe el reporte y el video de un análisis, y los muestra en cualquier navegador a quien tenga el enlace y la contraseña.
 
